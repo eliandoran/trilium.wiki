@@ -19,6 +19,7 @@
     * [[Workspace]]
   * [[Keyboard shortcuts]]
   * [[Themes]]
+    * [[Theme gallery]]
   * Import & Export
     * [[Markdown]]
     * [[Evernote|Evernote import]]
